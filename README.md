@@ -23,7 +23,7 @@ MC Eternal 把冒险、魔法和科技装进了同一个世界，设有经典和
 
 简体中文翻译与本地化由 BERN 制作。如原作者希望下架，我会撤下这份汉化。
 
-[BERN 的 Telegram 频道](https://t.me/bern_000)
+[BERN 的 Telegram 频道](https://t.me/bern_000) · [Boosty](https://boosty.to/bernkas) · [Patreon](https://www.patreon.com/c/bernkas/)
 
 #MCE #MCETernal #MinecraftEternal #Minecraft #简体中文汉化
 
